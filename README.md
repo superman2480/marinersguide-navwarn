@@ -1,5 +1,7 @@
 # marinersguide-navwarn
 
+[![On GitHub's Eye View](https://img.shields.io/badge/on-GitHub's_Eye_View-39d0ff)](https://johnnythetank.github.io/githubs-eye-view/#layers=coastal-navigation-warnings)
+
 Navigational warning data feed for **Mariner's Guide PH**.
 
 A GitHub Action runs `scripts/navwarn.mjs` every 3 hours, collects the NAVAREA
